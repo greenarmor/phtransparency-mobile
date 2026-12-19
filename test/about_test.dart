@@ -181,6 +181,7 @@ void main() {
       scope: _scope(note: null, national: true),
     );
 
+    await tester.scrollUntilVisible(find.text(AppConfig.appVersion), 300);
     expect(find.text(AppConfig.appVersion), findsOneWidget);
   });
 
